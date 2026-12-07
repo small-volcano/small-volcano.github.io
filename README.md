@@ -1,5 +1,5 @@
 ### Hi there 👋
-[Can Bu's Homepage](https://small-volcano.github.io/)
+[Can Bu's Homepage]
 <!--
 **small-volcano/small-volcano** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
